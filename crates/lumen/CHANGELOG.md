@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.20](https://github.com/lucid-softworks/lumen/compare/v0.1.19...v0.1.20) - 2026-12-27
+
+### Added
+
+- *(embed)* support HTMLDDA semantics for host callables ([#1383](https://github.com/lucid-softworks/lumen/pull/1383))
+- *(web)* add TextEncoder.encodeInto ([#1376](https://github.com/lucid-softworks/lumen/pull/1376))
+
+### Fixed
+
+- *(engine)* keep built-in state in internal slots ([#1366](https://github.com/lucid-softworks/lumen/pull/1366))
+- *(iterator)* keep the state of built-in iterators out of their properties ([#1336](https://github.com/lucid-softworks/lumen/pull/1336))
+- *(http)* preserve header spelling in raw headers and server replies ([#1355](https://github.com/lucid-softworks/lumen/pull/1355))
+- *(node)* keep response header order instead of sorting by name ([#1346](https://github.com/lucid-softworks/lumen/pull/1346))
+- *(querystring)* honor default separators, maxKeys and custom coders ([#1375](https://github.com/lucid-softworks/lumen/pull/1375))
+- *(node:http)* reject duplicate Content-Length on upgrade responses ([#1361](https://github.com/lucid-softworks/lumen/pull/1361))
+- *(web)* validate WebAssembly data count in section order ([#1385](https://github.com/lucid-softworks/lumen/pull/1385))
+
 ## [0.1.19](https://github.com/lucid-softworks/lumen/compare/v0.1.18...v0.1.19) - 2026-12-26
 
 ### Fixed
